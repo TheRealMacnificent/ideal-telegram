@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TradeMaster Pro - Trading Education That Actually Works</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">TradeMaster <span>Pro</span></div>
+      <ul class="nav-links">
+        <li><a href="#features">What You'll Learn</a></li>
+        <li><a href="#testimonials">Students</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact" class="btn-small">Join Now</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Stop Gambling.<br>Start Trading Like a Pro.</h1>
+      <p class="subtitle">Professional-grade trading education • Forex • Crypto • Stocks • Proven strategies used by consistent traders</p>
+      <a href="#pricing" class="btn-primary">Get Lifetime Access – R2,997 → Now R997</a>
+      <div class="trust-badges">
+        <span><i class="fas fa-check-circle"></i> 200+ Students</span>
+        <span><i class="fas fa-check-circle"></i> 30-Day Money Back</span>
+        <span><i class="fas fa-check-circle"></i> Lifetime Updates</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Features / Curriculum -->
+  <section id="features" class="section">
+    <div class="container">
+      <h2>What You'll Master</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <i class="fas fa-chart-line icon"></i>
+          <h3>Smart Money Concepts</h3>
+          <p>Order blocks, fair value gaps, liquidity grabs, breaker blocks – institutional level reading.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-brain icon"></i>
+          <h3>Trading Psychology</h3>
+          <p>Kill FOMO, revenge trading & tilt. Build unbreakable discipline & routine.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-shield-alt icon"></i>
+          <h3>Risk & Money Management</h3>
+          <p>Position sizing, R:R ratios, max drawdown rules – protect capital first.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-search-dollar icon"></i>
+          <h3>Technical + Fundamental Edge</h3>
+          <p>Multi-timeframe analysis, news trading without getting chopped, macro context.</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-video icon"></i>
+          <h3>Live Trading breakdowns</h3>
+          <p>Real account recordings + weekly live sessions (recorded).</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-users-cog icon"></i>
+          <h3>Private Community</h3>
+          <p>Discord group – trade ideas, journal reviews, mentor Q&A.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <h2>Real Results from Real Traders</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial">
+          <p>"Went from blowing 3 accounts to +18% last month. Best trading decision I ever made."</p>
+          <div class="author">– Sipho M. (Forex)</div>
+        </div>
+        <div class="testimonial">
+          <p>"The psychology section alone paid for the course 10× over. No more emotional entries."</p>
+          <div class="author">– Lisa K. (Crypto)</div>
+        </div>
+        <div class="testimonial">
+          <p>"Clear step-by-step system. Finally understand why price moves the way it does."</p>
+          <div class="author">– Johan P. (Stocks & Indices)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section pricing">
+    <div class="container">
+      <h2>Choose Your Path</h2>
+      <div class="pricing-cards">
+        <div class="price-card featured">
+          <div class="ribbon">Best Value</div>
+          <h3>Lifetime Access</h3>
+          <div class="price">
+            <span class="old">R2,997</span>
+            <span class="new">R997</span>
+          </div>
+          <p>One-time payment • Never pay again</p>
+          <ul>
+            <li>Full course access</li>
+            <li>Private Discord community</li>
+            <li>Weekly market breakdowns</li>
+            <li>Lifetime updates</li>
+            <li>30-day money-back guarantee</li>
+          </ul>
+          <a href="#contact" class="btn-primary">Enroll Now – R997</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Final CTA -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2>Ready to Change Your Trading Game?</h2>
+      <p>Limited spots at this price – secure your seat before it goes back to R2,997</p>
+      <form class="cta-form">
+        <input type="email" placeholder="Your best email..." required>
+        <button type="submit" class="btn-primary">Get Instant Access →</button>
+      </form>
+      <p class="small">Spots are filling fast. Don't miss out.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 TradeMaster Pro • Not financial advice • Past performance ≠ future results</p>
+    </div>
+  </footer>
+
+  <script>
+    // Simple smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0f0f17;
+  color: #e0e0ff;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h1, h2, h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.btn-primary {
+  display: inline-block;
+  background: linear-gradient(90deg, #6366f1, #a855f7);
+  color: white;
+  padding: 14px 32px;
+  border-radius: 50px;
+  font-weight: 600;
+  margin: 20px 0;
+  transition: all 0.3s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+}
+
+.btn-small {
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  border: 1px solid #6366f1;
+  border-radius: 30px;
+  transition: all 0.3s;
+}
+
+.btn-small:hover {
+  background: #6366f1;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.logo span { color: #a855f7; }
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+  list-style: none;
+  align-items: center;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(rgba(15,15,23,0.85), rgba(15,15,23,0.9)), url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 4.2rem;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.subtitle {
+  font-size: 1.4rem;
+  margin-bottom: 30px;
+  color: #c4c4ff;
+}
+
+.trust-badges {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+  font-size: 1.1rem;
+}
+
+.trust-badges span { color: #a855f7; }
+
+/* Sections */
+.section {
+  padding: 100px 0;
+}
+
+h2 {
+  text-align: center;
+  font-size: 3.2rem;
+  margin-bottom: 60px;
+  background: linear-gradient(90deg, #c084fc, #a855f7, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Features */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.feature-card {
+  background: rgba(30,30,50,0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(99,102,241,0.2);
+  border-radius: 16px;
+  padding: 40px 30px;
+  text-align: center;
+  transition: all 0.4s;
+}
+
+.feature-card:hover {
+  transform: translateY(-12px);
+  border-color: #a855f7;
+  box-shadow: 0 20px 40px rgba(168,85,247,0.15);
+}
+
+.icon {
+  font-size: 3rem;
+  color: #a855f7;
+  margin-bottom: 20px;
+}
+
+/* Testimonials */
+.testimonials {
+  background: rgba(20,20,40,0.7);
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.testimonial {
+  background: rgba(40,40,70,0.5);
+  border-radius: 16px;
+  padding: 35px;
+  border-left: 4px solid #6366f1;
+}
+
+.author {
+  margin-top: 20px;
+  color: #a855f7;
+  font-weight: 600;
+}
+
+/* Pricing */
+.pricing-cards {
+  display: flex;
+  justify-content: center;
+}
+
+.price-card {
+  background: linear-gradient(135deg, rgba(30,30,50,0.9), rgba(20,20,40,0.9));
+  border: 1px solid rgba(168,85,247,0.3);
+  border-radius: 20px;
+  padding: 50px 40px;
+  width: 420px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.price-card.featured {
+  border: 2px solid #a855f7;
+  box-shadow: 0 0 60px rgba(168,85,247,0.25);
+  transform: scale(1.08);
+  z-index: 10;
+}
+
+.ribbon {
+  position: absolute;
+  top: 25px;
+  right: -45px;
+  background: #a855f7;
+  color: white;
+  padding: 8px 60px;
+  transform: rotate(45deg);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.price .old {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 1.6rem;
+}
+
+.price .new {
+  font-size: 3.8rem;
+  color: #fff;
+  font-weight: 700;
+  display: block;
+  margin: 15px 0;
+}
+
+.price-card ul {
+  list-style: none;
+  margin: 30px 0;
+  text-align: left;
+}
+
+.price-card ul li {
+  margin: 14px 0;
+  font-size: 1.1rem;
+}
+
+.price-card ul li::before {
+  content: "✔ ";
+  color: #a855f7;
+  margin-right: 10px;
+}
+
+/* Contact */
+.cta-form {
+  display: flex;
+  max-width: 580px;
+  margin: 40px auto;
+  gap: 12px;
+}
+
+.cta-form input {
+  flex: 1;
+  padding: 18px 24px;
+  border: 1px solid #444;
+  border-radius: 50px;
+  background: rgba(30,30,50,0.6);
+  color: white;
+  font-size: 1.1rem;
+}
+
+.cta-form button {
+  white-space: nowrap;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 60px 0 30px;
+  color: #888;
+  font-size: 0.95rem;
+  border-top: 1px solid #222;
+}
+
+.small { font-size: 0.95rem; color: #aaa; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 { font-size: 3rem; }
+  .nav-links { gap: 20px; font-size: 0.95rem; }
+  .pricing-cards { flex-direction: column; align-items: center; }
+  .price-card.featured { transform: scale(1); }
+  .cta-form { flex-direction: column; }
+}
